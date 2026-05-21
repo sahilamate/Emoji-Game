@@ -1,0 +1,58 @@
+.emoji-cards{
+    background-color: white;
+    width: 900px;
+    min-height: 100vh;
+    border-radius: 10px;
+    background: linear-gradient(to right, rgb(180, 41, 255), rgb(190, 70, 255), rgb(201, 100, 255));
+}
+
+.emoji-cards ul{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin: 30px 80px;
+    gap: 20px;
+}
+
+.emoji-cards ul li{
+    list-style: none;
+    background-color: rgba(255, 255, 255, 0.395);
+    height: 200px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.emoji-cards ul li button{
+    background: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.emoji-cards ul li img{
+    width: 100px;
+    cursor: pointer;
+}
+
+@media (max-width: 800px){
+    .emoji-cards ul{
+        display: grid;
+        grid-template-columns: auto auto auto;
+        margin: 30px 20px;
+    }
+    .emoji-cards ul li img{
+        width: 70px;
+    }
+}
+
+@media (max-width: 550px){
+    .emoji-cards ul{
+        grid-template-columns: auto;
+        margin: 30px 20px;
+    }
+    .emoji-cards ul li img{
+        width: 100px;
+    }
+}
